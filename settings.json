@@ -4,6 +4,7 @@
     "type": "command",
     "command": "bash ~/.claude-code/statusline-command.sh"
   },
+  "theme": "auto",
   "autoMode": {
     "environment": [
       "### Org-wide",
@@ -31,6 +32,5 @@
       "**Trusted repo**: None configured",
       "**Org-specific CLIs**: None configured"
     ]
-  },
-  "theme": "auto"
+  }
 }
