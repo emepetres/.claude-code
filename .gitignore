@@ -1,6 +1,54 @@
-*
-!.gitignore
-!.gitattributes
-!settings.json
-!statusline-command.sh
-!install-deps.sh
+# Blacklist: ignore what Claude Code writes by itself (state, caches,
+# secrets, per-machine data). Anything else you add here - CLAUDE.md,
+# agents/, commands/, hooks/, output-styles/, your own skills/ and
+# plugins, keybindings.json, scripts - is tracked and travels between machines.
+
+# --- Secrets and account state ---
+.credentials.json
+.claude.json
+.claude.json.backup*
+
+# --- Machine-local overrides ---
+settings.local.json
+
+# --- Session data and history ---
+history.jsonl
+projects/
+sessions/
+session-env/
+shell-snapshots/
+file-history/
+paste-cache/
+todos/
+plans/
+tasks/
+
+# --- Caches, logs and telemetry ---
+backups/
+cache/
+debug/
+downloads/
+ide/
+logs/
+statsig/
+telemetry/
+.last-cleanup
+*.lock
+
+# --- Org-managed settings synced from the server ---
+policy-limits.json*
+remote-settings.json*
+
+# --- Plugins: installed/synced copies (enable them via settings.json instead) ---
+plugins/cache/
+plugins/data/
+plugins/marketplaces/
+plugins/repos/
+plugins/synced/
+plugins/known_marketplaces.json
+plugins/installed_plugins*.json
+plugins/plugin-directory-cache*.json
+plugins/.last_*
+
+# --- Skills synced from claude.ai (your own skills/<name>/ are tracked) ---
+skills/synced/
