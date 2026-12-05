@@ -32,5 +32,6 @@
       "**Trusted repo**: None configured",
       "**Org-specific CLIs**: None configured"
     ]
-  }
+  },
+  "autoMemoryEnabled": false
 }
