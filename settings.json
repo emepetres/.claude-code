@@ -28,8 +28,9 @@
       "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
       "### User-specific",
       "**Primary use of Claude Code**: software development, article writing, and software audits",
-      "**Trusted repo**: D:\\dev\\learning\\ai-coding-crash-course (working directory; no remotes configured)",
+      "**Trusted repo**: None configured",
       "**Org-specific CLIs**: None configured"
     ]
-  }
+  },
+  "theme": "auto"
 }
