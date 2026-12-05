@@ -1,4 +1,6 @@
 *
 !.gitignore
+!.gitattributes
 !settings.json
 !statusline-command.sh
+!install-deps.sh
