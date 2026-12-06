@@ -4,6 +4,7 @@
     "type": "command",
     "command": "bash ~/.claude-code/statusline-command.sh"
   },
+  "autoMemoryEnabled": false,
   "theme": "auto",
   "autoMode": {
     "environment": [
@@ -33,5 +34,7 @@
       "**Org-specific CLIs**: None configured"
     ]
   },
-  "autoMemoryEnabled": false
+  "enabledPlugins": {
+    "emepetres-skills@synced": false
+  }
 }
