@@ -53,6 +53,7 @@ plugins/plugin-catalog-cache*.json
 plugins/.last_*
 plugins/up-to-date-pins.json
 plugins/store/
+plugins/.trash/
 
 # --- Skills synced from claude.ai (your own skills/<name>/ are tracked) ---
 skills/synced/

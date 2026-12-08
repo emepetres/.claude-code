@@ -63,7 +63,16 @@
   "enabledPlugins": {
     "mattpocock-skills@claude-plugins-official": true,
     "cowork-plugin-management@synced": false,
-    "writing@synced": false
+    "writing@synced": false,
+    "engineering@emepetres-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "emepetres-skills": {
+      "source": {
+        "source": "github",
+        "repo": "emepetres/skills"
+      }
+    }
   },
   "autoMemoryEnabled": false,
   "theme": "auto",
