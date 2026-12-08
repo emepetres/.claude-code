@@ -1,12 +1,69 @@
 {
+  "syncClaudeAiSkills": false,
+  "env": {
+    "CLAUDE_CODE_USE_POWERSHELL_TOOL": "0",
+    "CLAUDE_CODE_DISABLE_CRON": "1"
+  },
+  "permissions": {
+    "deny": [
+      "SendFeedback",
+      "ReportFindings",
+      "ShareOnboardingGuide",
+      "Agent(claude)",
+      "Agent(statusline-setup)",
+      "ScheduleWakeup",
+      "McpTaskCheck",
+      "EnterPlanMode",
+      "ExitPlanMode",
+      "Agent(Plan)"
+    ]
+  },
   "model": "opus",
+  "disableClaudeAiConnectors": true,
+  "skillOverrides": {
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:learn": "off",
+    "anthropic-skills:google-workspace": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:xlsx": "off",
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:built-in-browser": "off",
+    "anthropic-skills:chrome-browser": "off",
+    "anthropic-skills:deep-research": "off",
+    "anthropic-skills:algorithmic-art": "off",
+    "anthropic-skills:skill-creator": "off",
+    "anthropic-skills:web-artifacts-builder": "off",
+    "anthropic-skills:canvas-design": "off",
+    "anthropic-skills:theme-factory": "off",
+    "anthropic-skills:import-memory": "off",
+    "dataviz": "off",
+    "code-review": "off",
+    "claude-approvals": "off",
+    "schedule": "off",
+    "plugin-authoring": "off",
+    "workflow-authoring": "off",
+    "keybindings-help": "off",
+    "ship": "user-invocable-only",
+    "steward": "user-invocable-only",
+    "loop": "user-invocable-only",
+    "fewer-permission-prompts": "user-invocable-only",
+    "simplify": "user-invocable-only",
+    "anthropic-skills:doc-coauthoring": "off",
+    "claude-api": "off",
+    "ship-local": "user-invocable-only",
+    "init": "off"
+  },
+  "disableWorkflows": true,
+  "enableArtifact": false,
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude-code/statusline-command.sh"
   },
   "enabledPlugins": {
-    "emepetres-skills@synced": false,
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "cowork-plugin-management@synced": false,
+    "writing@synced": false
   },
   "autoMemoryEnabled": false,
   "theme": "auto",

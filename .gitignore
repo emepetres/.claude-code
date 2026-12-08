@@ -33,6 +33,7 @@ logs/
 statsig/
 telemetry/
 .last-cleanup
+.last-update-result.json
 *.lock
 
 # --- Org-managed settings synced from the server ---
@@ -48,7 +49,11 @@ plugins/synced/
 plugins/known_marketplaces.json
 plugins/installed_plugins*.json
 plugins/plugin-directory-cache*.json
+plugins/plugin-catalog-cache*.json
 plugins/.last_*
+plugins/up-to-date-pins.json
+plugins/store/
 
 # --- Skills synced from claude.ai (your own skills/<name>/ are tracked) ---
 skills/synced/
+skills/.trash/
