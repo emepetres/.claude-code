@@ -23,6 +23,12 @@ todos/
 plans/
 tasks/
 
+# --- Background agents: daemon state, keys and jobs ---
+/daemon/
+/daemon.log
+/daemon.status.json
+/jobs/
+
 # --- Caches, logs and telemetry ---
 backups/
 cache/
