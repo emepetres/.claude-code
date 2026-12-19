@@ -19,6 +19,10 @@
     ]
   },
   "model": "opus",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "disableClaudeAiConnectors": true,
   "skillOverrides": {
     "anthropic-skills:docs": "off",
