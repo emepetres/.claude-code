@@ -4,6 +4,10 @@
     "CLAUDE_CODE_USE_POWERSHELL_TOOL": "0",
     "CLAUDE_CODE_DISABLE_CRON": "1"
   },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "permissions": {
     "deny": [
       "SendFeedback",
@@ -19,10 +23,6 @@
     ]
   },
   "model": "opus",
-  "attribution": {
-    "commit": "",
-    "pr": ""
-  },
   "disableClaudeAiConnectors": true,
   "skillOverrides": {
     "anthropic-skills:docs": "off",
@@ -65,10 +65,8 @@
     "command": "bash ~/.claude-code/statusline-command.sh"
   },
   "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true,
     "cowork-plugin-management@synced": false,
-    "writing@synced": false,
-    "engineering@emepetres-skills": true
+    "writing@synced": false
   },
   "extraKnownMarketplaces": {
     "emepetres-skills": {
@@ -77,6 +75,11 @@
         "repo": "emepetres/skills"
       }
     }
+  },
+  "language": "Español",
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
   },
   "autoMemoryEnabled": false,
   "theme": "auto",
@@ -107,5 +110,6 @@
       "**Trusted repo**: None configured",
       "**Org-specific CLIs**: None configured"
     ]
-  }
+  },
+  "voiceEnabled": true
 }
